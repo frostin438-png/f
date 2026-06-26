@@ -1,0 +1,18 @@
+{
+  "fog.ambient": {
+    "sounds": [
+      {
+        "name": "fogiscoming:fog/ambient_wind",
+        "stream": true
+      }
+    ]
+  },
+  "fog.warning": {
+    "sounds": [
+      {
+        "name": "fogiscoming:fog/warning_rumble",
+        "stream": false
+      }
+    ]
+  }
+}

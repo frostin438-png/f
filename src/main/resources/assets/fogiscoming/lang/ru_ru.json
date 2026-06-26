@@ -1,0 +1,10 @@
+{
+  "fogiscoming.hud.fog_coming": "Туман приближается...",
+  "fogiscoming.hud.fog_active": "☁ Туман: Уровень %d",
+  "fogiscoming.hud.time_remaining": "Осталось: %s",
+  "fogiscoming.hud.time_until": "%s",
+  "fogiscoming.command.status": "[Туман] Статус: %s",
+  "fogiscoming.command.reset": "[Туман] Цикл сброшен.",
+  "fogiscoming.command.started": "[Туман] Туман начинается прямо сейчас!",
+  "fogiscoming.command.stopped": "[Туман] Туман рассеян."
+}

@@ -1,0 +1,10 @@
+{
+  "fogiscoming.hud.fog_coming": "Fog is Coming...",
+  "fogiscoming.hud.fog_active": "☁ Fog Level %d",
+  "fogiscoming.hud.time_remaining": "Remaining: %s",
+  "fogiscoming.hud.time_until": "%s",
+  "fogiscoming.command.status": "[Fog] Status: %s",
+  "fogiscoming.command.reset": "[Fog] Cycle fully reset.",
+  "fogiscoming.command.started": "[Fog] Fog wave starting now!",
+  "fogiscoming.command.stopped": "[Fog] Fog cleared."
+}
